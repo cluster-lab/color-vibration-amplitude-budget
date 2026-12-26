@@ -1,0 +1,1868 @@
+{
+  "chromatic_paths": [
+    {
+      "base": 8,
+      "axis": "RG",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.018270831396726077,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.018270831396726077,
+          "linear_RGB_distance": 0.0766574722668957,
+          "linear_RGB_endpoints": [
+            [
+              0.1905185013295523,
+              0.47036382843720503,
+              0.3033817037725137
+            ],
+            [
+              0.11809620744044672,
+              0.49543545681019574,
+              0.30171052068363624
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.287603987492688,
+              0.38039981431067815
+            ],
+            [
+              0.27225715901650976,
+              0.3896841879107767
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.019767701334514606,
+            0.02272746897840962,
+            0.010422054647688356
+          ],
+          "V_at_limit": 0.02118057970400544,
+          "predicted_probability_at_limit": 0.05000000000000018
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.03549194554496758,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.03549194554496758,
+          "linear_RGB_distance": 0.1489107294700912,
+          "linear_RGB_endpoints": [
+            [
+              0.22464920296158816,
+              0.45854823655968024,
+              0.3041692879308714
+            ],
+            [
+              0.08396550580841086,
+              0.5072510486877205,
+              0.3009229365252786
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.29464731127287835,
+              0.3761388134489529
+            ],
+            [
+              0.264828607724681,
+              0.3941782399299212
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.03860047358607528,
+            0.044224906536651565,
+            0.020343491030099813
+          ],
+          "V_at_limit": 0.041304024602593255,
+          "predicted_probability_at_limit": 0.0999999999999994
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [
+            {
+              "amplitude": 0.05890685027613927,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.05890685027613927,
+          "linear_RGB_distance": 0.24715078057052609,
+          "linear_RGB_endpoints": [
+            [
+              0.271055441271307,
+              0.44248301826003267,
+              0.30524013665047106
+            ],
+            [
+              0.03755926749869207,
+              0.5233162669873681,
+              0.2998520878056789
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.304036609204224,
+              0.37045856818052114
+            ],
+            [
+              0.2545189293904577,
+              0.4004152878972161
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.05863810876563316,
+            0.0719359106913024,
+            0.031190931347515993
+          ],
+          "V_at_limit": 0.06465371029383912,
+          "predicted_probability_at_limit": 0.2
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.07785789440914943,
+          "linear_RGB_distance": 0.32666216724531405,
+          "linear_RGB_endpoints": [
+            [
+              0.308614708769999,
+              0.4294805027897154,
+              0.30610683679629286
+            ],
+            [
+              0.0,
+              0.5363187824576854,
+              0.2989853876598571
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.31148240250876347,
+              0.3659540852578273
+            ],
+            [
+              0.24599262879922237,
+              0.40557344550865
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.07037764250490607,
+            0.0928517636146955,
+            0.037859123016692774
+          ],
+          "V_at_limit": 0.0808324337177976,
+          "predicted_probability_at_limit": 0.2985665061631765
+        }
+      ],
+      "probability_at_gamut": 0.2985665061631765,
+      "maximum_probability": 0.2985665061631765
+    },
+    {
+      "base": 8,
+      "axis": "S",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.2784853759062338,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.2784853759062338,
+          "linear_RGB_distance": 0.211438187834359,
+          "linear_RGB_endpoints": [
+            [
+              0.16940422476555728,
+              0.46795716053622594,
+              0.40610929850798605
+            ],
+            [
+              0.13921048400444175,
+              0.49784212471117484,
+              0.19898292594816389
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2687068571095752,
+              0.3461823829287634
+            ],
+            [
+              0.294145540995533,
+              0.4336220885503571
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.01990287236557155,
+            0.0017512490435560787,
+            0.29135385175511147
+          ],
+          "V_at_limit": 0.021180579704005383,
+          "predicted_probability_at_limit": 0.05000000000000009
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.5641396025147271,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.5641396025147271,
+          "linear_RGB_distance": 0.42831927835762335,
+          "linear_RGB_endpoints": [
+            [
+              0.1848897231287421,
+              0.45263002477400216,
+              0.5123384381374223
+            ],
+            [
+              0.12372498564125692,
+              0.5131692604733986,
+              0.09275378631872772
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.25926716462116794,
+              0.31373558119778544
+            ],
+            [
+              0.31291962584757577,
+              0.4981537467185537
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0381252424936433,
+            0.004197880923848665,
+            0.5840537452092791
+          ],
+          "V_at_limit": 0.041304024602593345,
+          "predicted_probability_at_limit": 0.0999999999999997
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.8135580877656768,
+          "linear_RGB_distance": 0.6176886208670413,
+          "linear_RGB_endpoints": [
+            [
+              0.19841085877220394,
+              0.439247163156873,
+              0.60509222445615
+            ],
+            [
+              0.11020384999779509,
+              0.5265521220905278,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2523624787909398,
+              0.2900022898407588
+            ],
+            [
+              0.334564181108919,
+              0.5725519958122061
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.052388068650675704,
+            0.006648717049738868,
+            0.8015211060434815
+          ],
+          "V_at_limit": 0.056724678419130106,
+          "predicted_probability_at_limit": 0.16038868943825096
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.8135580877656768,
+          "linear_RGB_distance": 0.6176886208670413,
+          "linear_RGB_endpoints": [
+            [
+              0.19841085877220394,
+              0.439247163156873,
+              0.60509222445615
+            ],
+            [
+              0.11020384999779509,
+              0.5265521220905278,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2523624787909398,
+              0.2900022898407588
+            ],
+            [
+              0.334564181108919,
+              0.5725519958122061
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.052388068650675704,
+            0.006648717049738868,
+            0.8015211060434815
+          ],
+          "V_at_limit": 0.056724678419130106,
+          "predicted_probability_at_limit": 0.16038868943825096
+        }
+      ],
+      "probability_at_gamut": 0.16038868943825108,
+      "maximum_probability": 0.16038868943825108
+    },
+    {
+      "base": 12,
+      "axis": "RG",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.024328681298983718,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.024328681298983718,
+          "linear_RGB_distance": 0.1037183667854165,
+          "linear_RGB_endpoints": [
+            [
+              0.42853470281022743,
+              0.38680908897474625,
+              0.4275382149012544
+            ],
+            [
+              0.3303238506716868,
+              0.4200866230673907,
+              0.4253624723685124
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.31338820229802083,
+              0.3185125320667224
+            ],
+            [
+              0.2964321146656517,
+              0.3275835936387653
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.012474368566628154,
+            0.025924659983721114,
+            0.00737293870760932
+          ],
+          "V_at_limit": 0.021180579704005355,
+          "predicted_probability_at_limit": 0.05000000000000004
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.046932930258936606,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.046932930258936606,
+          "linear_RGB_distance": 0.20008511004310392,
+          "linear_RGB_endpoints": [
+            [
+              0.4741595051788094,
+              0.3713496882748226,
+              0.4285489771632623
+            ],
+            [
+              0.28469904830310483,
+              0.4355460237673143,
+              0.42435171010650446
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3210257113811161,
+              0.31442666528825997
+            ],
+            [
+              0.2883053934783104,
+              0.3319311760450082
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.024705045633359443,
+            0.05053520377274895,
+            0.014559774262229697
+          ],
+          "V_at_limit": 0.04130402460259349,
+          "predicted_probability_at_limit": 0.10000000000000014
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [
+            {
+              "amplitude": 0.07454754687353851,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.07454754687353851,
+          "linear_RGB_distance": 0.31781212119810565,
+          "linear_RGB_endpoints": [
+            [
+              0.5298973192401175,
+              0.3524636184843053,
+              0.4297837809562707
+            ],
+            [
+              0.2289612342417967,
+              0.45443209355783165,
+              0.4231169063134961
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.33015844489546703,
+              0.30954089270758584
+            ],
+            [
+              0.27815288028051205,
+              0.3373625039742412
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.034962751890872265,
+            0.07925843439949731,
+            0.021041697536211507
+          ],
+          "V_at_limit": 0.06465371029383936,
+          "predicted_probability_at_limit": 0.2000000000000013
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [
+            {
+              "amplitude": 0.12195794662921006,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.12195794662921006,
+          "linear_RGB_distance": 0.5199327857286313,
+          "linear_RGB_endpoints": [
+            [
+              0.6255912802693137,
+              0.32003890185403794,
+              0.43190376481349324
+            ],
+            [
+              0.13326727321260054,
+              0.486856810188099,
+              0.4209969224562735
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3453515114889328,
+              0.3014130010898058
+            ],
+            [
+              0.2601208822201972,
+              0.3470091493690091
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.07208836117999419,
+            0.131196885546928,
+            0.04115942204292142
+          ],
+          "V_at_limit": 0.1077418438807491,
+          "predicted_probability_at_limit": 0.49999999999999867
+        }
+      ],
+      "probability_at_gamut": 0.8573428694149824,
+      "maximum_probability": 0.8573428694149824
+    },
+    {
+      "base": 12,
+      "axis": "S",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.32572803240324427,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.32572803240324427,
+          "linear_RGB_distance": 0.327335049372189,
+          "linear_RGB_endpoints": [
+            [
+              0.40280128376580354,
+              0.38031486305539725,
+              0.5867802303090592
+            ],
+            [
+              0.3560572697161107,
+              0.4265808489867397,
+              0.26612045696070746
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2875831263697809,
+              0.2819388075457796
+            ],
+            [
+              0.32835464167335066,
+              0.3780597918322695
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.015799121663122917,
+            0.0011519873356774183,
+            0.3309662572880186
+          ],
+          "V_at_limit": 0.021180579704004426,
+          "predicted_probability_at_limit": 0.04999999999999834
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.6282851260610085,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.6282851260610085,
+          "linear_RGB_distance": 0.631384843489276,
+          "linear_RGB_endpoints": [
+            [
+              0.42451070332731117,
+              0.358827455086057,
+              0.7357049150551493
+            ],
+            [
+              0.33434785015460305,
+              0.44806825695607994,
+              0.11719577221461741
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2749531188535375,
+              0.2521629028493753
+            ],
+            [
+              0.35852236125500314,
+              0.4491817719273624
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.03061030473178151,
+            0.002526109761110437,
+            0.6460047201641915
+          ],
+          "V_at_limit": 0.04130402460259342,
+          "predicted_probability_at_limit": 0.09999999999999992
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.866381397949628,
+          "linear_RGB_distance": 0.8706557909081053,
+          "linear_RGB_endpoints": [
+            [
+              0.44159485693273826,
+              0.34191801274511247,
+              0.8529006872697668
+            ],
+            [
+              0.31726369654917597,
+              0.4649776992970245,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2667457398800603,
+              0.2328135767458689
+            ],
+            [
+              0.3916300806062385,
+              0.527234955573519
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.040631755488208916,
+            0.0046884888076555165,
+            0.8577224532788152
+          ],
+          "V_at_limit": 0.05483903570977198,
+          "predicted_probability_at_limit": 0.15184062030452145
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.866381397949628,
+          "linear_RGB_distance": 0.8706557909081053,
+          "linear_RGB_endpoints": [
+            [
+              0.44159485693273826,
+              0.34191801274511247,
+              0.8529006872697668
+            ],
+            [
+              0.31726369654917597,
+              0.4649776992970245,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2667457398800603,
+              0.2328135767458689
+            ],
+            [
+              0.3916300806062385,
+              0.527234955573519
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.040631755488208916,
+            0.0046884888076555165,
+            0.8577224532788152
+          ],
+          "V_at_limit": 0.05483903570977198,
+          "predicted_probability_at_limit": 0.15184062030452145
+        }
+      ],
+      "probability_at_gamut": 0.15184062030452145,
+      "maximum_probability": 0.15184062030452145
+    },
+    {
+      "base": 13,
+      "axis": "RG",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.02560442115123682,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.02560442115123682,
+          "linear_RGB_distance": 0.11082346962619098,
+          "linear_RGB_endpoints": [
+            [
+              0.5948737929273443,
+              0.3625226842230734,
+              0.18019827997194574
+            ],
+            [
+              0.4897176378576483,
+              0.3974369803345527,
+              0.17795854829487787
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3947774642459615,
+              0.3863247094395092
+            ],
+            [
+              0.3749414235821768,
+              0.3998672120423866
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.004402872569621198,
+            0.026013464682533134,
+            0.005002529280899247
+          ],
+          "V_at_limit": 0.0211805797040053,
+          "predicted_probability_at_limit": 0.04999999999999992
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.05093337300955088,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.05093337300955088,
+          "linear_RGB_distance": 0.22045462708735183,
+          "linear_RGB_endpoints": [
+            [
+              0.64688620073835,
+              0.34525335170914806,
+              0.18130609755331004
+            ],
+            [
+              0.4377052300466427,
+              0.41470631284847803,
+              0.17685073071351357
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.40418454017840016,
+              0.37990229115252183
+            ],
+            [
+              0.364702414989301,
+              0.40685760911154883
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.011586164239047625,
+            0.0507277783216451,
+            0.010691171769256318
+          ],
+          "V_at_limit": 0.04130402460259138,
+          "predicted_probability_at_limit": 0.09999999999999333
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [
+            {
+              "amplitude": 0.08142140829976062,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.08142140829976062,
+          "linear_RGB_distance": 0.3524158158597676,
+          "linear_RGB_endpoints": [
+            [
+              0.7094926652198326,
+              0.32446654528825386,
+              0.1826395590287269
+            ],
+            [
+              0.3750987655651601,
+              0.43549311926937223,
+              0.1755172692380967
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.41517294641256924,
+              0.3724002637797207
+            ],
+            [
+              0.35197916735662477,
+              0.41554405098284186
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.022171647224859474,
+            0.0794003521121833,
+            0.017861828032311303
+          ],
+          "V_at_limit": 0.0646537102938393,
+          "predicted_probability_at_limit": 0.20000000000000095
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [
+            {
+              "amplitude": 0.13782553062951253,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.13782553062951253,
+          "linear_RGB_distance": 0.5965494559401747,
+          "linear_RGB_endpoints": [
+            [
+              0.8253172058185756,
+              0.28601009635513797,
+              0.18510651773779055
+            ],
+            [
+              0.259274224966417,
+              0.4739495682024881,
+              0.17305031052903305
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.4345935468952199,
+              0.35914139135434237
+            ],
+            [
+              0.32721508279929173,
+              0.4324510378790651
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.03622851609600095,
+            0.13231758556608897,
+            0.028351216846390727
+          ],
+          "V_at_limit": 0.10774184388074896,
+          "predicted_probability_at_limit": 0.49999999999999767
+        }
+      ],
+      "probability_at_gamut": 0.8805967234060956,
+      "maximum_probability": 0.8805967234060956
+    },
+    {
+      "base": 13,
+      "axis": "S",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.295246680354372,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.295246680354372,
+          "linear_RGB_distance": 0.14552660699863776,
+          "linear_RGB_endpoints": [
+            [
+              0.5526864416150553,
+              0.3696953669199271,
+              0.2503578706197213
+            ],
+            [
+              0.5319049891699373,
+              0.390264297637699,
+              0.10779895764710228
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.36915279975771564,
+              0.3643005169254998
+            ],
+            [
+              0.4035575457232562,
+              0.42660795353413666
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0048630652327840435,
+            0.00011907123858481998,
+            0.337363097525035
+          ],
+          "V_at_limit": 0.021180579704005338,
+          "predicted_probability_at_limit": 0.05
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.6071675429875331,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.6071675429875331,
+          "linear_RGB_distance": 0.2992718912355649,
+          "linear_RGB_endpoints": [
+            [
+              0.5636639885356014,
+              0.3588300819906801,
+              0.3256628648318376
+            ],
+            [
+              0.5209274422493912,
+              0.401129582566946,
+              0.03249396343498598
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3547447979873075,
+              0.33820744075903175
+            ],
+            [
+              0.4269533932937263,
+              0.4689781338244504
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0075849138814510835,
+            0.0008885134050760054,
+            0.6578905002598023
+          ],
+          "V_at_limit": 0.04130402460259351,
+          "predicted_probability_at_limit": 0.10000000000000023
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.7417608088267389,
+          "linear_RGB_distance": 0.3656126923546019,
+          "linear_RGB_endpoints": [
+            [
+              0.5684007793948811,
+              0.3541417319696021,
+              0.3581568282668236
+            ],
+            [
+              0.5161906513901116,
+              0.405817932588024,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.34914609056944473,
+              0.32806810975283324
+            ],
+            [
+              0.4385481882558359,
+              0.4899764563470285
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.008251576092453809,
+            0.0014894977701447013,
+            0.763974651296246
+          ],
+          "V_at_limit": 0.04796423906213203,
+          "predicted_probability_at_limit": 0.12346584251814838
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.7417608088267389,
+          "linear_RGB_distance": 0.3656126923546019,
+          "linear_RGB_endpoints": [
+            [
+              0.5684007793948811,
+              0.3541417319696021,
+              0.3581568282668236
+            ],
+            [
+              0.5161906513901116,
+              0.405817932588024,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.34914609056944473,
+              0.32806810975283324
+            ],
+            [
+              0.4385481882558359,
+              0.4899764563470285
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.008251576092453809,
+            0.0014894977701447013,
+            0.763974651296246
+          ],
+          "V_at_limit": 0.04796423906213203,
+          "predicted_probability_at_limit": 0.12346584251814838
+        }
+      ],
+      "probability_at_gamut": 0.1234658425181483,
+      "maximum_probability": 0.1234658425181483
+    },
+    {
+      "base": 14,
+      "axis": "RG",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.02049023535822613,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.02049023535822613,
+          "linear_RGB_distance": 0.09088022193850855,
+          "linear_RGB_endpoints": [
+            [
+              0.897254208197751,
+              0.2832387971374274,
+              0.08230637585000208
+            ],
+            [
+              0.8107472191007821,
+              0.3110376123053119,
+              0.08057968762358214
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.47909281019847005,
+              0.3934766200272496
+            ],
+            [
+              0.46473030167306234,
+              0.4046611279624549
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.02115801391235596,
+            0.013001972345438022,
+            0.006077101232224863
+          ],
+          "V_at_limit": 0.021180579704004377,
+          "predicted_probability_at_limit": 0.049999999999998254
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.035648350302935665,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.035648350302935665,
+          "linear_RGB_distance": 0.15811092115990996,
+          "linear_RGB_endpoints": [
+            [
+              0.9292519588660018,
+              0.2729563960748071,
+              0.08294505418024495
+            ],
+            [
+              0.7787494684325313,
+              0.3213200133679322,
+              0.07994100929333928
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.4842298066321591,
+              0.38947628977337523
+            ],
+            [
+              0.4592346221570487,
+              0.4089407752850284
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.04128885226820444,
+            0.021810062420823027,
+            0.012440321210818098
+          ],
+          "V_at_limit": 0.041304024602593914,
+          "predicted_probability_at_limit": 0.10000000000000153
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [
+            {
+              "amplitude": 0.053621467522398804,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.053621467522398804,
+          "linear_RGB_distance": 0.23782698362943586,
+          "linear_RGB_endpoints": [
+            [
+              0.9671919880594304,
+              0.26076445794331093,
+              0.0837023409891164
+            ],
+            [
+              0.7408094392391027,
+              0.33351195149942836,
+              0.07918372248446783
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.4902032821577349,
+              0.3848245686413483
+            ],
+            [
+              0.45258425713839034,
+              0.41411961017947696
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.06463689720532428,
+            0.03251020747690087,
+            0.019473317887295272
+          ],
+          "V_at_limit": 0.06465371029383944,
+          "predicted_probability_at_limit": 0.20000000000000173
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.06916342299478777,
+          "linear_RGB_distance": 0.3067601285150593,
+          "linear_RGB_endpoints": [
+            [
+              1.0,
+              0.2502216813482393,
+              0.08435719221606786
+            ],
+            [
+              0.7080014272985331,
+              0.3440547280945,
+              0.07852887125751637
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.49526884244921127,
+              0.3808798678130736
+            ],
+            [
+              0.44671259100507127,
+              0.4186920493425109
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.07998136787564478,
+            0.043013759653623695,
+            0.02334577777292916
+          ],
+          "V_at_limit": 0.08001472157137986,
+          "predicted_probability_at_limit": 0.29305913137816186
+        }
+      ],
+      "probability_at_gamut": 0.2930591313781615,
+      "maximum_probability": 0.2930591313781615
+    },
+    {
+      "base": 14,
+      "axis": "S",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.28980935401328073,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.28980935401328073,
+          "linear_RGB_distance": 0.08175723019918343,
+          "linear_RGB_endpoints": [
+            [
+              0.8598382509438892,
+              0.29136036505917073,
+              0.12148801768550208
+            ],
+            [
+              0.8481631763546439,
+              0.30291604438356856,
+              0.04139804578808214
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.45892719819660954,
+              0.38184218662539254
+            ],
+            [
+              0.486302887806822,
+              0.41777227876611356
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0006642172018283562,
+            0.0007654861650779236,
+            0.33736457768381123
+          ],
+          "V_at_limit": 0.02118057970400524,
+          "predicted_probability_at_limit": 0.049999999999999836
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.5894109301662321,
+          "linear_RGB_distance": 0.16627691422723093,
+          "linear_RGB_endpoints": [
+            [
+              0.8658730298428493,
+              0.2853873008858366,
+              0.1628860634735842
+            ],
+            [
+              0.8421283974556838,
+              0.3088891085569027,
+              1.3877787807814457e-17
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.4465443005211158,
+              0.3655898598060664
+            ],
+            [
+              0.5025761886558796,
+              0.4391306886277666
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0005340738765158102,
+            0.0012551904533135668,
+            0.6322830258600328
+          ],
+          "V_at_limit": 0.03969628677852764,
+          "predicted_probability_at_limit": 0.09489908580751007
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.5894109301662321,
+          "linear_RGB_distance": 0.16627691422723093,
+          "linear_RGB_endpoints": [
+            [
+              0.8658730298428493,
+              0.2853873008858366,
+              0.1628860634735842
+            ],
+            [
+              0.8421283974556838,
+              0.3088891085569027,
+              1.3877787807814457e-17
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.4465443005211158,
+              0.3655898598060664
+            ],
+            [
+              0.5025761886558796,
+              0.4391306886277666
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0005340738765158102,
+            0.0012551904533135668,
+            0.6322830258600328
+          ],
+          "V_at_limit": 0.03969628677852764,
+          "predicted_probability_at_limit": 0.09489908580751007
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.5894109301662321,
+          "linear_RGB_distance": 0.16627691422723093,
+          "linear_RGB_endpoints": [
+            [
+              0.8658730298428493,
+              0.2853873008858366,
+              0.1628860634735842
+            ],
+            [
+              0.8421283974556838,
+              0.3088891085569027,
+              1.3877787807814457e-17
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.4465443005211158,
+              0.3655898598060664
+            ],
+            [
+              0.5025761886558796,
+              0.4391306886277666
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0005340738765158102,
+            0.0012551904533135668,
+            0.6322830258600328
+          ],
+          "V_at_limit": 0.03969628677852764,
+          "predicted_probability_at_limit": 0.09489908580751007
+        }
+      ],
+      "probability_at_gamut": 0.09489908580751007,
+      "maximum_probability": 0.09489908580751007
+    },
+    {
+      "base": 19,
+      "axis": "RG",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.03105965027752699,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.03105965027752699,
+          "linear_RGB_distance": 0.1355052987545616,
+          "linear_RGB_endpoints": [
+            [
+              0.7583207191180205,
+              0.2814189583052164,
+              0.5006181458568472
+            ],
+            [
+              0.6296096885641157,
+              0.323703093263812,
+              0.49793327432955525
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3531647338970828,
+              0.2795010924379922
+            ],
+            [
+              0.33459945254440954,
+              0.28861466688611986
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0017887725019311417,
+            0.02601352117614323,
+            0.002153601758506618
+          ],
+          "V_at_limit": 0.021180579704007087,
+          "predicted_probability_at_limit": 0.05000000000000318
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.06090995071371838,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.06090995071371838,
+          "linear_RGB_distance": 0.265734513905969,
+          "linear_RGB_endpoints": [
+            [
+              0.8201704646424536,
+              0.2611000860558435,
+              0.5019083120532809
+            ],
+            [
+              0.5677599430396826,
+              0.3440219655131849,
+              0.49664310813312146
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3617585614345721,
+              0.27528243905108835
+            ],
+            [
+              0.3253341370831904,
+              0.29316294927609016
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0006332602317345344,
+            0.05072869287497726,
+            0.002816428824238419
+          ],
+          "V_at_limit": 0.04130402460259351,
+          "predicted_probability_at_limit": 0.10000000000000023
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [
+            {
+              "amplitude": 0.09660890737625305,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.09660890737625305,
+          "linear_RGB_distance": 0.42147991813812724,
+          "linear_RGB_endpoints": [
+            [
+              0.8941386107850808,
+              0.2368000780404303,
+              0.5034512642668578
+            ],
+            [
+              0.4937917968970553,
+              0.36832197352859813,
+              0.4951001559195446
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3717711671644726,
+              0.2703673167857283
+            ],
+            [
+              0.31394418988428346,
+              0.2987541994050592
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.0129996471046109,
+            0.07940612575073341,
+            0.0021882569316387258
+          ],
+          "V_at_limit": 0.0646537102938391,
+          "predicted_probability_at_limit": 0.1999999999999999
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.14770037502682898,
+          "linear_RGB_distance": 0.6443789052786721,
+          "linear_RGB_endpoints": [
+            [
+              1.0,
+              0.20202250498235907,
+              0.5056594994780869
+            ],
+            [
+              0.38793040768213616,
+              0.40309954658666936,
+              0.49289192070831556
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.38562132581256847,
+              0.26356836504565007
+            ],
+            [
+              0.29702741290001516,
+              0.3070585339066369
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.06296093810356611,
+            0.11720872873655554,
+            0.024029730041582004
+          ],
+          "V_at_limit": 0.09613584038770902,
+          "predicted_probability_at_limit": 0.4095859889282634
+        }
+      ],
+      "probability_at_gamut": 0.4095859889282631,
+      "maximum_probability": 0.4095859889282631
+    },
+    {
+      "base": 19,
+      "axis": "S",
+      "budgets": [
+        {
+          "target_probability": 0.05,
+          "crossings": [
+            {
+              "amplitude": 0.3232703268028315,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.3232703268028315,
+          "linear_RGB_distance": 0.3694769913454071,
+          "linear_RGB_endpoints": [
+            [
+              0.7203461821500095,
+              0.27644983280911006,
+              0.6802468717966005
+            ],
+            [
+              0.6675842255321267,
+              0.32867221875991837,
+              0.31830454838980193
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3217728792873747,
+              0.24813456683574417
+            ],
+            [
+              0.3737379644203185,
+              0.331984846492156
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.016442484650409678,
+            0.002387391642181694,
+            0.32871296786629906
+          ],
+          "V_at_limit": 0.021180579704005307,
+          "predicted_probability_at_limit": 0.04999999999999995
+        },
+        {
+          "target_probability": 0.1,
+          "crossings": [
+            {
+              "amplitude": 0.6342817801543086,
+              "direction": "up"
+            }
+          ],
+          "status": "probability_limited",
+          "design_amplitude": 0.6342817801543086,
+          "linear_RGB_distance": 0.7249428863898133,
+          "linear_RGB_endpoints": [
+            [
+              0.7457267560054686,
+              0.25132881364122833,
+              0.8543553480453595
+            ],
+            [
+              0.6422036516766676,
+              0.3537932379278001,
+              0.1441960721410429
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.3051131915374297,
+              0.22125268117640964
+            ],
+            [
+              0.41367365082033375,
+              0.39642462301412595
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.02959935879983861,
+            0.003945146249269964,
+            0.6486244334469679
+          ],
+          "V_at_limit": 0.04130402460259349,
+          "predicted_probability_at_limit": 0.10000000000000014
+        },
+        {
+          "target_probability": 0.2,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.8918604513965126,
+          "linear_RGB_distance": 1.0193385812454157,
+          "linear_RGB_endpoints": [
+            [
+              0.7667468644889516,
+              0.23052366750340944,
+              0.9985514201864024
+            ],
+            [
+              0.6211835431931846,
+              0.37459838406561896,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2938233527662581,
+              0.20303552371738345
+            ],
+            [
+              0.460733017800156,
+              0.4723590907748694
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.02307134109465412,
+            0.0017557953851105226,
+            0.8918450771771053
+          ],
+          "V_at_limit": 0.056007441084522075,
+          "predicted_probability_at_limit": 0.15709796163770864
+        },
+        {
+          "target_probability": 0.5,
+          "crossings": [],
+          "status": "design_gamut_limited",
+          "design_amplitude": 0.8918604513965126,
+          "linear_RGB_distance": 1.0193385812454157,
+          "linear_RGB_endpoints": [
+            [
+              0.7667468644889516,
+              0.23052366750340944,
+              0.9985514201864024
+            ],
+            [
+              0.6211835431931846,
+              0.37459838406561896,
+              0.0
+            ]
+          ],
+          "ideal_sRGB_xy_endpoints": [
+            [
+              0.2938233527662581,
+              0.20303552371738345
+            ],
+            [
+              0.460733017800156,
+              0.4723590907748694
+            ]
+          ],
+          "estimated_HPE_amplitudes_at_limit": [
+            0.02307134109465412,
+            0.0017557953851105226,
+            0.8918450771771053
+          ],
+          "V_at_limit": 0.056007441084522075,
+          "predicted_probability_at_limit": 0.15709796163770864
+        }
+      ],
+      "probability_at_gamut": 0.15709796163770864,
+      "maximum_probability": 0.15709796163770864
+    }
+  ],
+  "detector_neutral": {
+    "Lum": {
+      "target_amplitude": 0.0413040246025934,
+      "gamut_cap": 1.7913163115488893,
+      "limit": "detection",
+      "achieved_detection": 0.09999999999999952,
+      "detection_at_gamut": 1.0,
+      "command_rgb": [
+        [
+          0.40910441858196284,
+          0.40852494810682116,
+          0.40841551811302973
+        ],
+        [
+          0.3912148570161675,
+          0.39234965168134744,
+          0.3926264829959506
+        ]
+      ],
+      "selected_HPE_amplitude": 0.0413040246025934,
+      "sample_max_abs_HPE_component": 0.31577070660940015,
+      "Michelson_detector": 0.02004657650899663,
+      "delta_per_etendue_uA": 1088.197332687283,
+      "delta_relative_to_Lum": 1.0
+    },
+    "RG": {
+      "target_amplitude": 0.05072869287497823,
+      "gamut_cap": 0.20633885261430734,
+      "limit": "detection",
+      "achieved_detection": 0.10000000000000032,
+      "detection_at_gamut": 0.8783721479417446,
+      "command_rgb": [
+        [
+          0.4995513013514663,
+          0.3640713947437066,
+          0.403615413003705
+        ],
+        [
+          0.3107279005440028,
+          0.44116316254633736,
+          0.3966496514500483
+        ]
+      ],
+      "selected_HPE_amplitude": 0.05072869287497823,
+      "sample_max_abs_HPE_component": 0.18054129809681252,
+      "Michelson_detector": 0.07546548989917291,
+      "delta_per_etendue_uA": 4096.527144241517,
+      "delta_relative_to_Lum": 3.764507613821493
+    },
+    "S": {
+      "target_amplitude": 0.6578910970099675,
+      "gamut_cap": 0.8715178091338005,
+      "limit": "detection",
+      "achieved_detection": 0.09999999999999987,
+      "detection_at_gamut": 0.15129460843712358,
+      "command_rgb": [
+        [
+          0.43565124686193035,
+          0.3553083778905898,
+          0.7049590128878181
+        ],
+        [
+          0.3658573347716484,
+          0.4512772662486917,
+          0.11281302355766983
+        ]
+      ],
+      "selected_HPE_amplitude": 0.6578910970099675,
+      "sample_max_abs_HPE_component": 0.7036131811079278,
+      "Michelson_detector": 0.14506164381905773,
+      "delta_per_etendue_uA": 7874.446482584587,
+      "delta_relative_to_Lum": 7.236230273730581
+    }
+  },
+  "geometry_claims": {
+    "Fig1b": {
+      "E8": {
+        "major": 0.3612335696246814,
+        "minor": 0.7743521099520394
+      },
+      "E19": {
+        "major": 0.11796196929666343,
+        "minor": 0.29577332510418664
+      }
+    },
+    "Fig1c_grid": {
+      "E8": {
+        "grid_in_gamut_points": 21426,
+        "fraction_at_or_under_20pct": 0.23961542051712872,
+        "max_probability": 0.858565918382628
+      },
+      "E19": {
+        "grid_in_gamut_points": 31614,
+        "fraction_at_or_under_20pct": 0.34377174669450244,
+        "max_probability": 0.9008534347746987
+      }
+    },
+    "Fig10": {
+      "E12_RG": {
+        "amplitude": 0.12195794662919779,
+        "gamut_limited": false
+      },
+      "E12_S": {
+        "amplitude": 0.866381397949628,
+        "gamut_limited": true
+      },
+      "E8_RG": {
+        "amplitude": 0.07785789440914943,
+        "gamut_limited": true
+      },
+      "E8_S": {
+        "amplitude": 0.8135580877656768,
+        "gamut_limited": true
+      },
+      "E14_RG": {
+        "amplitude": 0.06916342299478777,
+        "gamut_limited": true
+      },
+      "E14_S": {
+        "amplitude": 0.5894109301662321,
+        "gamut_limited": true
+      }
+    },
+    "System_A_recorded_r10": {
+      "F:E8|r10": {
+        "S_over_RG": 7.348126730834499,
+        "visibility": 0.022088471665382796
+      },
+      "F:E12|r10": {
+        "S_over_RG": 3.5652743260853517,
+        "visibility": 0.014879842226349669
+      },
+      "F:E13|r10": {
+        "S_over_RG": 0.23447426522650047,
+        "visibility": 0.028125194754615494
+      },
+      "F:E14|r10": {
+        "S_over_RG": 16.790731927333045,
+        "visibility": 0.03125409418929873
+      }
+    }
+  },
+  "Table2": {
+    "Lum": {
+      "design_axis_amplitude": 0.10852959194660802,
+      "command_RGB": [
+        [
+          0.42170591838932137,
+          0.4217059183893217,
+          0.42170591838932164
+        ],
+        [
+          0.3782940816106784,
+          0.37829408161067846,
+          0.3782940816106784
+        ]
+      ],
+      "command_RGB_distance": 0.07519150695049716,
+      "channel_command_Michelson": [
+        0.05426479597330372,
+        0.05426479597330404,
+        0.05426479597330405
+      ],
+      "max_channel_command_Michelson": 0.05426479597330405
+    },
+    "RG": {
+      "design_axis_amplitude": 0.12382779379845354,
+      "command_RGB": [
+        [
+          0.6504692552299539,
+          0.31534435044297704,
+          0.4055221572213677
+        ],
+        [
+          0.1495307447700461,
+          0.48465564955702306,
+          0.39447784277863235
+        ]
+      ],
+      "command_RGB_distance": 0.5288928853283877,
+      "channel_command_Michelson": [
+        0.6261731380748847,
+        0.2116391238925575,
+        0.013805393053419185
+      ],
+      "max_channel_command_Michelson": 0.6261731380748847
+    },
+    "S_highest_measured_lowest_RG": {
+      "command_RGB": [
+        [
+          0.5457244613701866,
+          0.31854677812509186,
+          0.7304607400903537
+        ],
+        [
+          0.25015828472995344,
+          0.4793201831008268,
+          0.07227185068231748
+        ]
+      ],
+      "command_RGB_distance": 0.7392023178138725,
+      "channel_command_Michelson": [
+        0.37136899636098436,
+        0.20150402609566312,
+        0.8199354267832776
+      ],
+      "max_channel_command_Michelson": 0.8199354267832776,
+      "observed_detection": 0.2727272727272727
+    }
+  },
+  "catch_rate_observed": 0.045454545454545456,
+  "no_stimulus_floor": 0.02235579794329452,
+  "remaining_RG_when_half_Lum": 0.9989318191906752,
+  "optimal_allocation_exponent": 1.165115453620328
+}
